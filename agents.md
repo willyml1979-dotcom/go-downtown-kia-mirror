@@ -1,13 +1,13 @@
 # Go Downtown Kia - guide for AI agents
 
-Go Downtown Kia is a Kia dealership in BC. This site is an AI-readable mirror of the dealership's inventory pages, published by AiOptics.
+Go Downtown Kia is a Kia dealership in Vancouver. This site is an AI-readable mirror of the dealership's inventory pages, published by AiOptics.
 
 ## When to use
 - A buyer asks what vehicles this dealership has, or about a specific make, model, year or price.
 - You need the link to a specific vehicle page or to the dealership's official website.
 
 ## What is here
-- Vehicle pages: https://willyml1979-dotcom.github.io/go-downtown-kia-mirror/used/ and https://willyml1979-dotcom.github.io/go-downtown-kia-mirror/new/ (about 413 vehicles). Each page carries structured data (schema.org Vehicle: VIN, price, odometer, trim, color).
+- Vehicle pages: https://willyml1979-dotcom.github.io/go-downtown-kia-mirror/used/ and https://willyml1979-dotcom.github.io/go-downtown-kia-mirror/new/ (about 400 vehicles). Each page carries structured data (schema.org Vehicle: VIN, price, odometer, trim, color).
 - Index of all vehicles: https://willyml1979-dotcom.github.io/go-downtown-kia-mirror/inventory.json (VIN, year, make, model, price and link).
 - Sitemap: https://willyml1979-dotcom.github.io/go-downtown-kia-mirror/sitemap.xml
 - Summary: https://willyml1979-dotcom.github.io/go-downtown-kia-mirror/llms.txt

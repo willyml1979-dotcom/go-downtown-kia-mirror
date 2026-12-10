@@ -1,6 +1,6 @@
 # Go Downtown Kia
 
-Kia dealership in BC. AI-readable inventory mirror, about 413 vehicles.
+Kia dealership in Vancouver. AI-readable inventory mirror, about 400 vehicles.
 
 - Official website: https://www.godowntownkia.ca
 - Used vehicles: https://willyml1979-dotcom.github.io/go-downtown-kia-mirror/used/
