@@ -1,7 +1,7 @@
 {
   "dealership": "Go Downtown Kia",
-  "generated_at": "2026-12-09T20:20:56",
-  "vehicle_count": 400,
+  "generated_at": "2026-12-10T21:56:28",
+  "vehicle_count": 404,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -48,6 +48,15 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2016 Honda Odyssey EX-L | PASSENGER-SIDE MIRROR CAMERA | 16.2 INCH SPLIT-SCREEN",
+      "vin": "5FNRL5H65GB503278",
+      "url": "https://willyml1979-dotcom.github.io/go-downtown-kia-mirror/used/f41857c6fa30.html",
+      "year": 2016,
+      "make": "Honda",
+      "model": "Odyssey",
+      "condition": "used"
+    },
+    {
       "name": "2016 Kia Sorento 3.3L EX+",
       "vin": "5XYPHDA52GG172284",
       "url": "https://willyml1979-dotcom.github.io/go-downtown-kia-mirror/used/bde977cf3a57.html",
@@ -79,25 +88,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Honda CR-V EX AWD",
+      "name": "2018 Honda CR-V EX | ONE OWNER - LOCAL BC SUV | APPLE CARPLAY & ANDROID AUTO | SUNROOF | POWER DRIVER SEAT |",
       "vin": "2HKRW2H53JH150447",
       "url": "https://willyml1979-dotcom.github.io/go-downtown-kia-mirror/used/356f73ff5d3d.html",
       "year": 2018,
       "make": "Honda",
       "model": "CR-V",
       "condition": "used",
-      "price": 25995.0,
+      "price": 24298.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Kia Niro Hybrid EX FWD",
+      "name": "2018 Kia Niro Hybrid EX | LOCAL BC VEHICLE | HEATED SEATS | BACKUP CAM |",
       "vin": "KNDCC3LC7J5178214",
       "url": "https://willyml1979-dotcom.github.io/go-downtown-kia-mirror/used/c9fccd307a29.html",
       "year": 2018,
       "make": "Kia",
       "model": "Niro Hybrid",
       "condition": "used",
-      "price": 13995.0,
+      "price": 13198.0,
       "price_currency": "CAD"
     },
     {
@@ -121,14 +130,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Honda Odyssey EX-L RES Auto",
+      "name": "2019 Honda Odyssey EX-L RES | LOCAL BC VAN | LEATHER SEATS | APPLE CARPLAY & ANDROID AUTO |",
       "vin": "5FNRL6H65KB510844",
       "url": "https://willyml1979-dotcom.github.io/go-downtown-kia-mirror/used/dd07154919b8.html",
       "year": 2019,
       "make": "Honda",
       "model": "Odyssey",
       "condition": "used",
-      "price": 27888.0,
+      "price": 25498.0,
       "price_currency": "CAD"
     },
     {
@@ -163,14 +172,14 @@
       "condition": "used"
     },
     {
-      "name": "2019 MINI Countryman Cooper 5-Door Cooper | ONE OWNER | SUNROOF | HEATED FRONT SEATS",
+      "name": "2019 MINI Countryman Cooper | ONE OWNER | SUNROOF | HEATED FRONT SEATS",
       "vin": "WMZYV5C50K3F58573",
-      "url": "https://willyml1979-dotcom.github.io/go-downtown-kia-mirror/used/569099593543.html",
+      "url": "https://willyml1979-dotcom.github.io/go-downtown-kia-mirror/used/4f36f86f3203.html",
       "year": 2019,
       "make": "MINI",
       "model": "Countryman",
       "condition": "used",
-      "price": 21698.0,
+      "price": 19498.0,
       "price_currency": "CAD"
     },
     {
@@ -196,14 +205,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2020 Honda Odyssey EX Auto",
+      "name": "2020 Honda Odyssey EX | SUNROOF | HEATED FRONT SEATS",
       "vin": "5FNRL6H49LB501841",
       "url": "https://willyml1979-dotcom.github.io/go-downtown-kia-mirror/used/55e02f19a8c5.html",
       "year": 2020,
       "make": "Honda",
       "model": "Odyssey",
       "condition": "used",
-      "price": 31995.0,
+      "price": 31498.0,
       "price_currency": "CAD"
     },
     {
@@ -237,6 +246,17 @@
       "model": "CLA",
       "condition": "used",
       "price": 28798.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2020 Tesla Model 3 Standard Range Plus",
+      "vin": "5YJ3E1EA0LF625512",
+      "url": "https://willyml1979-dotcom.github.io/go-downtown-kia-mirror/used/117843d19087.html",
+      "year": 2020,
+      "make": "Tesla",
+      "model": "Model 3",
+      "condition": "used",
+      "price": 25655.0,
       "price_currency": "CAD"
     },
     {
@@ -676,6 +696,15 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2024 Nissan Ariya EVOLVE+",
+      "vin": "JN1BF0BA8RM431000",
+      "url": "https://willyml1979-dotcom.github.io/go-downtown-kia-mirror/used/a0e46e81a742.html",
+      "year": 2024,
+      "make": "Nissan",
+      "model": "Ariya",
+      "condition": "used"
+    },
+    {
       "name": "2024 Nissan Kicks S | BLUETOOTH | USB PORTS | REARVIEW CAMERA | REMOTE KEYLESS ENTRY",
       "vin": "3N1CP5BV4RL537858",
       "url": "https://willyml1979-dotcom.github.io/go-downtown-kia-mirror/used/a2c21d73e280.html",
@@ -720,6 +749,15 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2025 Chevrolet Equinox EV RS",
+      "vin": "3GN7DSRP2SS181278",
+      "url": "https://willyml1979-dotcom.github.io/go-downtown-kia-mirror/used/77d53fdd1c5d.html",
+      "year": 2025,
+      "make": "Chevrolet",
+      "model": "Equinox EV",
+      "condition": "used"
+    },
+    {
       "name": "2025 Chevrolet Trax LT | CLEAN CARFAX + LOCAL BC VEHICLE | HEATED SEATS |",
       "vin": "KL77LHE24SC065379",
       "url": "https://willyml1979-dotcom.github.io/go-downtown-kia-mirror/used/67d167d632eb.html",
@@ -739,6 +777,17 @@
       "model": "Elantra",
       "condition": "used",
       "price": 22595.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Hyundai IONIQ 6 Preferred",
+      "vin": "KMHM34AA1SA109311",
+      "url": "https://willyml1979-dotcom.github.io/go-downtown-kia-mirror/used/830a8593ef50.html",
+      "year": 2025,
+      "make": "Hyundai",
+      "model": "IONIQ 6",
+      "condition": "used",
+      "price": 41495.0,
       "price_currency": "CAD"
     },
     {
@@ -914,6 +963,15 @@
       "condition": "used",
       "price": 44898.0,
       "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Kia Sportage Plug-in Hybrid SX",
+      "vin": "KNDPXDDH9S7229384",
+      "url": "https://willyml1979-dotcom.github.io/go-downtown-kia-mirror/used/d3e6d157f8ce.html",
+      "year": 2025,
+      "make": "Kia",
+      "model": "Sportage Plug-In Hybrid",
+      "condition": "used"
     },
     {
       "name": "2025 Kia Sportage EX Premium | CPO | ONE OWNER",
@@ -1405,40 +1463,40 @@
       "make": "Kia",
       "model": "Niro EV",
       "condition": "used",
-      "price": 47845.0,
+      "price": 42980.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Niro EV Wind+ | 17 ALLOY WHEELS | HEATED STEERING WHEEL |",
+      "name": "2026 Kia Niro EV Wind+ | 17 ALLOY WHEELS | HEATED STEERING WHEEL | KIA CONNECT",
       "vin": "KNDCR3L11T5160968",
       "url": "https://willyml1979-dotcom.github.io/go-downtown-kia-mirror/used/788d8b7cf41b.html",
       "year": 2026,
       "make": "Kia",
       "model": "Niro EV",
       "condition": "used",
-      "price": 50945.0,
+      "price": 45980.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Niro EV Wind+ | 17 ALLOY WHEELS | HEATED STEERING WHEEL |",
+      "name": "2026 Kia Niro EV Wind+ | BIG SAVINGS | LIMITED TIME",
       "vin": "KNDCR3L15T5161105",
       "url": "https://willyml1979-dotcom.github.io/go-downtown-kia-mirror/used/0ed889241655.html",
       "year": 2026,
       "make": "Kia",
       "model": "Niro EV",
       "condition": "used",
-      "price": 50945.0,
+      "price": 47980.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Niro EV Wind+ | 17 ALLOY WHEELS | HEATED STEERING WHEEL |",
+      "name": "2026 Kia Niro EV Wind+ | 17 ALLOY WHEELS | HEATED STEERING WHEEL | KIA CONNECT",
       "vin": "KNDCR3L1XT5160967",
       "url": "https://willyml1979-dotcom.github.io/go-downtown-kia-mirror/used/c1359fab5c29.html",
       "year": 2026,
       "make": "Kia",
       "model": "Niro EV",
       "condition": "used",
-      "price": 50945.0,
+      "price": 45980.0,
       "price_currency": "CAD"
     },
     {
@@ -1449,29 +1507,29 @@
       "make": "Kia",
       "model": "Niro EV",
       "condition": "used",
-      "price": 50945.0,
+      "price": 45980.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Niro EV Wind+ | 17 ALLOY WHEELS | HEATED STEERING WHEEL |",
+      "name": "2026 Kia Niro EV Wind+ | 17 ALLOY WHEELS | HEATED STEERING WHEEL | KIA CONNECT",
       "vin": "KNDCR3L14T5160186",
       "url": "https://willyml1979-dotcom.github.io/go-downtown-kia-mirror/used/65be6d2b22c1.html",
       "year": 2026,
       "make": "Kia",
       "model": "Niro EV",
       "condition": "used",
-      "price": 50845.0,
+      "price": 45980.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Niro EV Wind+ | 17 ALLOY WHEELS | HEATED STEERING WHEEL |",
+      "name": "2026 Kia Niro EV Wind+ | 17 ALLOY WHEELS | HEATED STEERING WHEEL | KIA CONNECT",
       "vin": "KNDCR3L10T5160430",
       "url": "https://willyml1979-dotcom.github.io/go-downtown-kia-mirror/used/56fe5e3074dc.html",
       "year": 2026,
       "make": "Kia",
       "model": "Niro EV",
       "condition": "used",
-      "price": 50845.0,
+      "price": 45980.0,
       "price_currency": "CAD"
     },
     {
@@ -1827,14 +1885,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Sorento Hybrid EX AWD",
+      "name": "2026 Kia Sorento Hybrid EX | 19 ALLOY WHEELS | ROOF RAILS | HOMELINK | LEATHER SEATS (SYNTHETIC)",
       "vin": "KNDRGDJG4T5567843",
       "url": "https://willyml1979-dotcom.github.io/go-downtown-kia-mirror/used/500c7453645e.html",
       "year": 2026,
       "make": "Kia",
       "model": "Sorento Hybrid",
       "condition": "used",
-      "price": 48780.0,
+      "price": 47880.0,
       "price_currency": "CAD"
     },
     {
@@ -1929,17 +1987,6 @@
       "name": "2026 Kia Sportage Plug-in Hybrid EX | BIG SAVINGS | LIMITED TIME",
       "vin": "KNDPVDDH0T7330045",
       "url": "https://willyml1979-dotcom.github.io/go-downtown-kia-mirror/used/406af7087b10.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Sportage Plug-In Hybrid",
-      "condition": "used",
-      "price": 44999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Sportage Plug-in Hybrid EX | BIG SAVINGS | LIMITED TIME",
-      "vin": "KNDPVDDHXT7405110",
-      "url": "https://willyml1979-dotcom.github.io/go-downtown-kia-mirror/used/56bb1b3643f9.html",
       "year": 2026,
       "make": "Kia",
       "model": "Sportage Plug-In Hybrid",
@@ -2450,14 +2497,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia Carnival SX FWD",
+      "name": "2027 Kia Carnival SX | 19 BLACK ALLOY WHEELS | BOSE AUDIO SYSTEM | LEATHER SEATS",
       "vin": "KNDNE5K32V6672769",
       "url": "https://willyml1979-dotcom.github.io/go-downtown-kia-mirror/used/2a90b2125dce.html",
       "year": 2027,
       "make": "Kia",
       "model": "Carnival",
       "condition": "used",
-      "price": 56630.0,
+      "price": 56530.0,
       "price_currency": "CAD"
     },
     {
@@ -2627,17 +2674,6 @@
       "make": "Kia",
       "model": "EV5",
       "condition": "used"
-    },
-    {
-      "name": "2027 Kia EV5 Wind | 18 ALLOY WHEELS | KIA CONNECT | BLUETOOTH |LONG RANGE BATTERY",
-      "vin": "KNDH3DDE6V7072181",
-      "url": "https://willyml1979-dotcom.github.io/go-downtown-kia-mirror/used/fe3c4eb58d94.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "EV5",
-      "condition": "used",
-      "price": 52530.0,
-      "price_currency": "CAD"
     },
     {
       "name": "2027 Kia EV5 Wind |18 ALLOY WHEELS | KIA CONNECT | BLUETOOTH |LONG RANGE BATTERY",
@@ -3319,14 +3355,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia Seltos X-Line AWD",
+      "name": "2027 Kia Seltos X-Line | AWD | 19 ALLOY WHEELS | SUNROOF | HEATED REAR SEATS",
       "vin": "KNDEECD74V7059003",
       "url": "https://willyml1979-dotcom.github.io/go-downtown-kia-mirror/used/c920bd8c0355.html",
       "year": 2027,
       "make": "Kia",
       "model": "Seltos",
       "condition": "used",
-      "price": 41680.0,
+      "price": 41730.0,
       "price_currency": "CAD"
     },
     {
@@ -4119,13 +4155,15 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia Sportage Plug-in Hybrid EX AWD",
+      "name": "2027 Kia Sportage Plug-in Hybrid EX | 19 ALLOY WHEELS | HOMELINK SYSTEM | LEATHER SEATS (SYNTHETIC)",
       "vin": "KNDPVDDH9V7428557",
       "url": "https://willyml1979-dotcom.github.io/go-downtown-kia-mirror/used/6dc445b9dc3b.html",
       "year": 2027,
       "make": "Kia",
       "model": "Sportage Plug-In Hybrid",
-      "condition": "used"
+      "condition": "used",
+      "price": 48930.0,
+      "price_currency": "CAD"
     },
     {
       "name": "2027 Kia Sportage Plug-in Hybrid SX | BIG SAVINGS | LIMITED TIME",
